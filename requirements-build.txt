@@ -1,0 +1,2 @@
+# Optional dependency for building a Windows executable; not needed to run app.py.
+pyinstaller>=6.0
